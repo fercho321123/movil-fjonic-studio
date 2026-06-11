@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Creación de Proyecto"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etNombreProyecto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del proyecto"/>
+
+        <EditText
+            android:id="@+id/etClienteAsociado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cliente asociado"/>
+
+        <EditText
+            android:id="@+id/etTipoProyecto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tipo de proyecto"/>
+
+        <EditText
+            android:id="@+id/etPrioridad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Prioridad (Alta, Media, Baja)"/>
+
+        <EditText
+            android:id="@+id/etLider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Líder del proyecto"/>
+
+        <EditText
+            android:id="@+id/etFechaEntrega"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha de entrega"/>
+
+        <EditText
+            android:id="@+id/etPresupuestoProyecto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Presupuesto"
+            android:inputType="number"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Estado"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <Spinner
+            android:id="@+id/spEstado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/etDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Descripción del proyecto"
+            android:gravity="top"/>
+
+        <Button
+            android:id="@+id/btnCrearProyecto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Crear Proyecto"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
